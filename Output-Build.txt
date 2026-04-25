@@ -1,0 +1,6 @@
+﻿Build started at 13:45...
+1>------ Build started: Project: Student Activity Evaluation System, Configuration: Debug Any CPU ------
+1>  Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+1>  Student Activity Evaluation System -> C:\Users\baluy\source\repos\Student Activity Evaluation System\Student Activity Evaluation System\bin\Debug\net10.0\Student Activity Evaluation System.dll
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 13:45 and took 07.847 seconds ==========
